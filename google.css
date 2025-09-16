@@ -1,0 +1,123 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.general-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header {
+  width: 100%;
+  height: 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav {
+  width: 95%;
+  display: flex;
+  gap: 20px;
+  justify-content: end;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+}
+nav bi {
+  font-size: 30px;
+}
+main {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+main h1 {
+  font-size: 90px;
+  font-family: sans-serif;
+  text-align: center;
+}
+main .blue {
+  color: rgba(0, 0, 255, 0.575);
+}
+main .red {
+  color: red;
+}
+main .yellow {
+  color: orange;
+}
+main .green {
+  color: green;
+}
+.search {
+  width: 55%;
+  height: 25px;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.457);
+  padding: 10px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+input {
+  width: 80%;
+  height: 100%;
+  border: none;
+  outline: none;
+}
+.shortcuts {
+  width: 55%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+}
+.shortcut-container {
+  width: 15%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 4px;
+}
+.shortcut-container img {
+  width: 25%;
+  height: 25%;
+  background-color: rgba(128, 128, 128, 0.292);
+  padding: 10px;
+  border-radius: 100%;
+}
+.shortcut-container:hover {
+  background-color: rgba(128, 128, 128, 0.292);
+}
+footer {
+  width: 100%;
+  height: 12%;
+  display: flex;
+  justify-content: center;
+}
+.footer-content {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.footer-content i {
+  font-size: 14px;
+}
+footer button {
+  background-color: lightblue;
+  border-radius: 30px;
+  padding: 10px 15px;
+  border: none;
+}
